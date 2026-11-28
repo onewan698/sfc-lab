@@ -339,12 +339,13 @@ if os.path.exists(lp):
             continue                    # 任14 台账（覆盖/奖项）与漏班记录结构不同，不混算
         if not in_rj or len(cells) < 7 or not re.fullmatch(r"26\d{3}", cells[0]):
             continue
-        hit = re.search(r"(\d)/9", cells[3])
+        # 2026-11-29：允许 3/8（有推迟场次时分母不是 9）
+        hit = re.search(r"(\d)\s*/\s*(\d+)", cells[3])
         nc = re.search(r"(\d+)\s*注\s*/\s*(\d+)\s*元", cells[2])
         win = re.search(r"(\d+)\s*元", cells[5])
         pnl = re.search(r"([+-]?\d+)\s*元", cells[-1])
         row = {"issue": cells[0], "ticket": cells[1],
-               "hit": (hit.group(1) + "/9") if hit else "--",
+               "hit": (hit.group(1) + "/" + hit.group(2)) if hit else "--",
                "bets": int(nc.group(1)) if nc else None,
                "cost": int(nc.group(2)) if nc else None,
                "result": cells[4],

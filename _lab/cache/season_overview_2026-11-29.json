@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-22T08:08:35",
+ "generated_at": "2026-11-29T08:08:20",
  "hist": {
   "8": {
    "zh": "英超",
@@ -8,16 +8,16 @@
      "season": "2026/2027",
      "sid": 28083,
      "overview": {
-      "matches": 107,
-      "total_goals": 293,
-      "avg_goals": 2.74,
-      "home_win_pct": 42.1,
-      "draw_pct": 28.0,
-      "away_win_pct": 29.9,
-      "home_goals": 164,
-      "away_goals": 129,
-      "avg_home_goals": 1.53,
-      "avg_away_goals": 1.21
+      "matches": 114,
+      "total_goals": 319,
+      "avg_goals": 2.8,
+      "home_win_pct": 43.9,
+      "draw_pct": 27.2,
+      "away_win_pct": 28.9,
+      "home_goals": 182,
+      "away_goals": 137,
+      "avg_home_goals": 1.6,
+      "avg_away_goals": 1.2
      }
     },
     {
@@ -77,16 +77,16 @@
      "season": "2026/2027",
      "sid": 27965,
      "overview": {
-      "matches": 124,
-      "total_goals": 355,
-      "avg_goals": 2.86,
-      "home_win_pct": 43.5,
-      "draw_pct": 25.8,
-      "away_win_pct": 30.6,
-      "home_goals": 198,
-      "away_goals": 157,
-      "avg_home_goals": 1.6,
-      "avg_away_goals": 1.27
+      "matches": 134,
+      "total_goals": 391,
+      "avg_goals": 2.92,
+      "home_win_pct": 42.5,
+      "draw_pct": 24.6,
+      "away_win_pct": 32.8,
+      "home_goals": 213,
+      "away_goals": 178,
+      "avg_home_goals": 1.59,
+      "avg_away_goals": 1.33
      }
     },
     {
@@ -146,16 +146,16 @@
      "season": "2026/2027",
      "sid": 28321,
      "overview": {
-      "matches": 88,
-      "total_goals": 297,
-      "avg_goals": 3.38,
-      "home_win_pct": 48.9,
-      "draw_pct": 21.6,
-      "away_win_pct": 29.5,
-      "home_goals": 179,
-      "away_goals": 118,
-      "avg_home_goals": 2.03,
-      "avg_away_goals": 1.34
+      "matches": 96,
+      "total_goals": 332,
+      "avg_goals": 3.46,
+      "home_win_pct": 50.0,
+      "draw_pct": 22.9,
+      "away_win_pct": 27.1,
+      "home_goals": 206,
+      "away_goals": 126,
+      "avg_home_goals": 2.15,
+      "avg_away_goals": 1.31
      }
     },
     {
@@ -215,16 +215,16 @@
      "season": "2026/2027",
      "sid": 27895,
      "overview": {
-      "matches": 114,
-      "total_goals": 354,
-      "avg_goals": 3.11,
-      "home_win_pct": 47.4,
-      "draw_pct": 16.7,
-      "away_win_pct": 36.0,
-      "home_goals": 183,
-      "away_goals": 171,
-      "avg_home_goals": 1.61,
-      "avg_away_goals": 1.5
+      "matches": 124,
+      "total_goals": 389,
+      "avg_goals": 3.14,
+      "home_win_pct": 47.6,
+      "draw_pct": 17.7,
+      "away_win_pct": 34.7,
+      "home_goals": 208,
+      "away_goals": 181,
+      "avg_home_goals": 1.68,
+      "avg_away_goals": 1.46
      }
     },
     {
@@ -284,16 +284,16 @@
      "season": "2026/2027",
      "sid": 28082,
      "overview": {
-      "matches": 96,
-      "total_goals": 281,
-      "avg_goals": 2.93,
-      "home_win_pct": 44.8,
-      "draw_pct": 22.9,
-      "away_win_pct": 32.3,
-      "home_goals": 154,
-      "away_goals": 127,
-      "avg_home_goals": 1.6,
-      "avg_away_goals": 1.32
+      "matches": 105,
+      "total_goals": 314,
+      "avg_goals": 2.99,
+      "home_win_pct": 45.7,
+      "draw_pct": 21.9,
+      "away_win_pct": 32.4,
+      "home_goals": 173,
+      "away_goals": 141,
+      "avg_home_goals": 1.65,
+      "avg_away_goals": 1.34
      }
     },
     {
@@ -353,16 +353,16 @@
      "season": "2026/2027",
      "sid": 28155,
      "overview": {
-      "matches": 72,
-      "total_goals": 291,
-      "avg_goals": 4.04,
-      "home_win_pct": 55.6,
-      "draw_pct": 9.7,
-      "away_win_pct": 34.7,
-      "home_goals": 167,
-      "away_goals": 124,
-      "avg_home_goals": 2.32,
-      "avg_away_goals": 1.72
+      "matches": 90,
+      "total_goals": 338,
+      "avg_goals": 3.76,
+      "home_win_pct": 53.3,
+      "draw_pct": 12.2,
+      "away_win_pct": 34.4,
+      "home_goals": 192,
+      "away_goals": 146,
+      "avg_home_goals": 2.13,
+      "avg_away_goals": 1.62
      }
     },
     {
@@ -422,16 +422,16 @@
      "season": "2026/2027",
      "sid": 27913,
      "overview": {
-      "matches": 72,
-      "total_goals": 214,
-      "avg_goals": 2.97,
-      "home_win_pct": 38.9,
-      "draw_pct": 16.7,
-      "away_win_pct": 44.4,
-      "home_goals": 103,
-      "away_goals": 111,
-      "avg_home_goals": 1.43,
-      "avg_away_goals": 1.54
+      "matches": 90,
+      "total_goals": 270,
+      "avg_goals": 3.0,
+      "home_win_pct": 40.0,
+      "draw_pct": 17.8,
+      "away_win_pct": 42.2,
+      "home_goals": 134,
+      "away_goals": 136,
+      "avg_home_goals": 1.49,
+      "avg_away_goals": 1.51
      }
     },
     {
@@ -491,16 +491,16 @@
      "season": "2026/2027",
      "sid": 27911,
      "overview": {
-      "matches": 54,
-      "total_goals": 149,
-      "avg_goals": 2.76,
-      "home_win_pct": 50.0,
-      "draw_pct": 27.8,
-      "away_win_pct": 22.2,
-      "home_goals": 85,
-      "away_goals": 64,
-      "avg_home_goals": 1.57,
-      "avg_away_goals": 1.19
+      "matches": 72,
+      "total_goals": 204,
+      "avg_goals": 2.83,
+      "home_win_pct": 52.8,
+      "draw_pct": 22.2,
+      "away_win_pct": 25.0,
+      "home_goals": 119,
+      "away_goals": 85,
+      "avg_home_goals": 1.65,
+      "avg_away_goals": 1.18
      }
     },
     {
@@ -585,16 +585,16 @@
      "season": "2026/2027",
      "sid": 27903,
      "overview": {
-      "matches": 191,
-      "total_goals": 557,
-      "avg_goals": 2.92,
-      "home_win_pct": 44.0,
-      "draw_pct": 25.7,
-      "away_win_pct": 30.4,
-      "home_goals": 315,
-      "away_goals": 242,
-      "avg_home_goals": 1.65,
-      "avg_away_goals": 1.27
+      "matches": 215,
+      "total_goals": 609,
+      "avg_goals": 2.83,
+      "home_win_pct": 43.7,
+      "draw_pct": 26.5,
+      "away_win_pct": 29.8,
+      "home_goals": 343,
+      "away_goals": 266,
+      "avg_home_goals": 1.6,
+      "avg_away_goals": 1.24
      }
     },
     {
@@ -654,15 +654,15 @@
      "season": "2026/2027",
      "sid": 28349,
      "overview": {
-      "matches": 175,
-      "total_goals": 495,
-      "avg_goals": 2.83,
-      "home_win_pct": 41.7,
-      "draw_pct": 28.0,
-      "away_win_pct": 30.3,
-      "home_goals": 270,
-      "away_goals": 225,
-      "avg_home_goals": 1.54,
+      "matches": 191,
+      "total_goals": 534,
+      "avg_goals": 2.8,
+      "home_win_pct": 39.8,
+      "draw_pct": 29.8,
+      "away_win_pct": 30.4,
+      "home_goals": 288,
+      "away_goals": 246,
+      "avg_home_goals": 1.51,
       "avg_away_goals": 1.29
      }
     },
@@ -723,14 +723,14 @@
      "season": "2026/2027",
      "sid": 28105,
      "overview": {
-      "matches": 115,
-      "total_goals": 308,
+      "matches": 117,
+      "total_goals": 314,
       "avg_goals": 2.68,
-      "home_win_pct": 41.7,
-      "draw_pct": 25.2,
-      "away_win_pct": 33.0,
-      "home_goals": 161,
-      "away_goals": 147,
+      "home_win_pct": 41.9,
+      "draw_pct": 24.8,
+      "away_win_pct": 33.3,
+      "home_goals": 164,
+      "away_goals": 150,
       "avg_home_goals": 1.4,
       "avg_away_goals": 1.28
      }
@@ -792,16 +792,16 @@
      "season": "2026/2027",
      "sid": 27923,
      "overview": {
-      "matches": 105,
-      "total_goals": 314,
-      "avg_goals": 2.99,
-      "home_win_pct": 48.6,
-      "draw_pct": 25.7,
-      "away_win_pct": 25.7,
-      "home_goals": 186,
-      "away_goals": 128,
+      "matches": 114,
+      "total_goals": 339,
+      "avg_goals": 2.97,
+      "home_win_pct": 49.1,
+      "draw_pct": 25.4,
+      "away_win_pct": 25.4,
+      "home_goals": 202,
+      "away_goals": 137,
       "avg_home_goals": 1.77,
-      "avg_away_goals": 1.22
+      "avg_away_goals": 1.2
      }
     },
     {
@@ -861,16 +861,16 @@
      "season": "2026/2027",
      "sid": 28379,
      "overview": {
-      "matches": 118,
-      "total_goals": 306,
-      "avg_goals": 2.59,
-      "home_win_pct": 38.1,
-      "draw_pct": 30.5,
-      "away_win_pct": 31.4,
-      "home_goals": 160,
-      "away_goals": 146,
-      "avg_home_goals": 1.36,
-      "avg_away_goals": 1.24
+      "matches": 135,
+      "total_goals": 361,
+      "avg_goals": 2.67,
+      "home_win_pct": 40.0,
+      "draw_pct": 29.6,
+      "away_win_pct": 30.4,
+      "home_goals": 198,
+      "away_goals": 163,
+      "avg_home_goals": 1.47,
+      "avg_away_goals": 1.21
      }
     },
     {
@@ -930,16 +930,16 @@
      "season": "2026/2027",
      "sid": 28479,
      "overview": {
-      "matches": 156,
-      "total_goals": 421,
-      "avg_goals": 2.7,
-      "home_win_pct": 44.9,
-      "draw_pct": 23.1,
-      "away_win_pct": 32.1,
-      "home_goals": 239,
-      "away_goals": 182,
-      "avg_home_goals": 1.53,
-      "avg_away_goals": 1.17
+      "matches": 168,
+      "total_goals": 458,
+      "avg_goals": 2.73,
+      "home_win_pct": 46.4,
+      "draw_pct": 22.6,
+      "away_win_pct": 31.0,
+      "home_goals": 265,
+      "away_goals": 193,
+      "avg_home_goals": 1.58,
+      "avg_away_goals": 1.15
      }
     },
     {
@@ -999,16 +999,16 @@
      "season": "2026/2027",
      "sid": 27958,
      "overview": {
-      "matches": 113,
-      "total_goals": 443,
-      "avg_goals": 3.92,
-      "home_win_pct": 32.7,
-      "draw_pct": 26.5,
-      "away_win_pct": 40.7,
-      "home_goals": 207,
-      "away_goals": 236,
+      "matches": 121,
+      "total_goals": 467,
+      "avg_goals": 3.86,
+      "home_win_pct": 33.9,
+      "draw_pct": 26.4,
+      "away_win_pct": 39.7,
+      "home_goals": 221,
+      "away_goals": 246,
       "avg_home_goals": 1.83,
-      "avg_away_goals": 2.09
+      "avg_away_goals": 2.03
      }
     },
     {
@@ -1068,15 +1068,15 @@
      "season": "2026/2027",
      "sid": 27947,
      "overview": {
-      "matches": 98,
-      "total_goals": 258,
-      "avg_goals": 2.63,
-      "home_win_pct": 39.8,
-      "draw_pct": 20.4,
-      "away_win_pct": 39.8,
-      "home_goals": 124,
-      "away_goals": 134,
-      "avg_home_goals": 1.27,
+      "matches": 103,
+      "total_goals": 268,
+      "avg_goals": 2.6,
+      "home_win_pct": 37.9,
+      "draw_pct": 21.4,
+      "away_win_pct": 40.8,
+      "home_goals": 127,
+      "away_goals": 141,
+      "avg_home_goals": 1.23,
       "avg_away_goals": 1.37
      }
     },
@@ -1137,16 +1137,16 @@
      "season": "2026/2027",
      "sid": 28275,
      "overview": {
-      "matches": 81,
-      "total_goals": 243,
-      "avg_goals": 3.0,
-      "home_win_pct": 40.7,
-      "draw_pct": 21.0,
-      "away_win_pct": 38.3,
-      "home_goals": 120,
-      "away_goals": 123,
-      "avg_home_goals": 1.48,
-      "avg_away_goals": 1.52
+      "matches": 88,
+      "total_goals": 273,
+      "avg_goals": 3.1,
+      "home_win_pct": 43.2,
+      "draw_pct": 19.3,
+      "away_win_pct": 37.5,
+      "home_goals": 135,
+      "away_goals": 138,
+      "avg_home_goals": 1.53,
+      "avg_away_goals": 1.57
      }
     },
     {
@@ -1173,16 +1173,16 @@
      "season": "2026/2027",
      "sid": 28440,
      "overview": {
-      "matches": 104,
-      "total_goals": 334,
-      "avg_goals": 3.21,
-      "home_win_pct": 51.0,
-      "draw_pct": 19.2,
-      "away_win_pct": 29.8,
-      "home_goals": 193,
-      "away_goals": 141,
-      "avg_home_goals": 1.86,
-      "avg_away_goals": 1.36
+      "matches": 113,
+      "total_goals": 351,
+      "avg_goals": 3.11,
+      "home_win_pct": 49.6,
+      "draw_pct": 19.5,
+      "away_win_pct": 31.0,
+      "home_goals": 201,
+      "away_goals": 150,
+      "avg_home_goals": 1.78,
+      "avg_away_goals": 1.33
      }
     },
     {
@@ -1209,16 +1209,16 @@
      "season": "2026/2027",
      "sid": 28121,
      "overview": {
-      "matches": 81,
-      "total_goals": 303,
-      "avg_goals": 3.74,
-      "home_win_pct": 44.4,
-      "draw_pct": 19.8,
-      "away_win_pct": 35.8,
-      "home_goals": 158,
-      "away_goals": 145,
-      "avg_home_goals": 1.95,
-      "avg_away_goals": 1.79
+      "matches": 87,
+      "total_goals": 320,
+      "avg_goals": 3.68,
+      "home_win_pct": 42.5,
+      "draw_pct": 23.0,
+      "away_win_pct": 34.5,
+      "home_goals": 166,
+      "away_goals": 154,
+      "avg_home_goals": 1.91,
+      "avg_away_goals": 1.77
      }
     },
     {
@@ -1245,16 +1245,16 @@
      "season": "2026/2027",
      "sid": 28203,
      "overview": {
-      "matches": 103,
-      "total_goals": 308,
-      "avg_goals": 2.99,
-      "home_win_pct": 47.6,
-      "draw_pct": 16.5,
-      "away_win_pct": 35.9,
-      "home_goals": 172,
-      "away_goals": 136,
-      "avg_home_goals": 1.67,
-      "avg_away_goals": 1.32
+      "matches": 112,
+      "total_goals": 340,
+      "avg_goals": 3.04,
+      "home_win_pct": 48.2,
+      "draw_pct": 15.2,
+      "away_win_pct": 36.6,
+      "home_goals": 189,
+      "away_goals": 151,
+      "avg_home_goals": 1.69,
+      "avg_away_goals": 1.35
      }
     },
     {
@@ -1314,16 +1314,16 @@
      "season": "2026",
      "sid": 26781,
      "overview": {
-      "matches": 212,
-      "total_goals": 702,
-      "avg_goals": 3.31,
-      "home_win_pct": 49.5,
-      "draw_pct": 19.8,
+      "matches": 218,
+      "total_goals": 728,
+      "avg_goals": 3.34,
+      "home_win_pct": 49.1,
+      "draw_pct": 20.2,
       "away_win_pct": 30.7,
-      "home_goals": 399,
-      "away_goals": 303,
-      "avg_home_goals": 1.88,
-      "avg_away_goals": 1.43
+      "home_goals": 414,
+      "away_goals": 314,
+      "avg_home_goals": 1.9,
+      "avg_away_goals": 1.44
      }
     },
     {
@@ -1383,14 +1383,14 @@
      "season": "2026",
      "sid": 26806,
      "overview": {
-      "matches": 227,
-      "total_goals": 641,
-      "avg_goals": 2.82,
-      "home_win_pct": 40.5,
-      "draw_pct": 24.7,
-      "away_win_pct": 34.8,
-      "home_goals": 351,
-      "away_goals": 290,
+      "matches": 232,
+      "total_goals": 657,
+      "avg_goals": 2.83,
+      "home_win_pct": 41.4,
+      "draw_pct": 24.1,
+      "away_win_pct": 34.5,
+      "home_goals": 360,
+      "away_goals": 297,
       "avg_home_goals": 1.55,
       "avg_away_goals": 1.28
      }
@@ -1452,16 +1452,16 @@
      "season": "2026/2027",
      "sid": 27897,
      "overview": {
-      "matches": 85,
-      "total_goals": 260,
-      "avg_goals": 3.06,
-      "home_win_pct": 47.1,
-      "draw_pct": 27.1,
-      "away_win_pct": 25.9,
-      "home_goals": 140,
-      "away_goals": 120,
+      "matches": 91,
+      "total_goals": 276,
+      "avg_goals": 3.03,
+      "home_win_pct": 46.2,
+      "draw_pct": 27.5,
+      "away_win_pct": 26.4,
+      "home_goals": 150,
+      "away_goals": 126,
       "avg_home_goals": 1.65,
-      "avg_away_goals": 1.41
+      "avg_away_goals": 1.38
      }
     },
     {
@@ -1488,15 +1488,15 @@
      "season": "2026/2027",
      "sid": 27919,
      "overview": {
-      "matches": 129,
-      "total_goals": 381,
-      "avg_goals": 2.95,
-      "home_win_pct": 49.6,
-      "draw_pct": 22.5,
-      "away_win_pct": 27.9,
-      "home_goals": 216,
-      "away_goals": 165,
-      "avg_home_goals": 1.67,
+      "matches": 138,
+      "total_goals": 405,
+      "avg_goals": 2.93,
+      "home_win_pct": 49.3,
+      "draw_pct": 21.7,
+      "away_win_pct": 29.0,
+      "home_goals": 228,
+      "away_goals": 177,
+      "avg_home_goals": 1.65,
       "avg_away_goals": 1.28
      }
     },
@@ -1557,16 +1557,16 @@
      "season": "2026/2027",
      "sid": 28003,
      "overview": {
-      "matches": 75,
-      "total_goals": 244,
-      "avg_goals": 3.25,
-      "home_win_pct": 49.3,
-      "draw_pct": 20.0,
-      "away_win_pct": 30.7,
-      "home_goals": 142,
-      "away_goals": 102,
+      "matches": 81,
+      "total_goals": 264,
+      "avg_goals": 3.26,
+      "home_win_pct": 49.4,
+      "draw_pct": 18.5,
+      "away_win_pct": 32.1,
+      "home_goals": 153,
+      "away_goals": 111,
       "avg_home_goals": 1.89,
-      "avg_away_goals": 1.36
+      "avg_away_goals": 1.37
      }
     },
     {
@@ -1593,16 +1593,16 @@
      "season": "2026/2027",
      "sid": 27896,
      "overview": {
-      "matches": 66,
-      "total_goals": 201,
-      "avg_goals": 3.05,
-      "home_win_pct": 48.5,
-      "draw_pct": 18.2,
-      "away_win_pct": 33.3,
-      "home_goals": 112,
-      "away_goals": 89,
-      "avg_home_goals": 1.7,
-      "avg_away_goals": 1.35
+      "matches": 72,
+      "total_goals": 216,
+      "avg_goals": 3.0,
+      "home_win_pct": 52.8,
+      "draw_pct": 16.7,
+      "away_win_pct": 30.6,
+      "home_goals": 123,
+      "away_goals": 93,
+      "avg_home_goals": 1.71,
+      "avg_away_goals": 1.29
      }
     },
     {
@@ -1662,16 +1662,16 @@
      "season": "2026/2027",
      "sid": 28274,
      "overview": {
-      "matches": 93,
-      "total_goals": 218,
-      "avg_goals": 2.34,
-      "home_win_pct": 41.9,
+      "matches": 100,
+      "total_goals": 235,
+      "avg_goals": 2.35,
+      "home_win_pct": 41.0,
       "draw_pct": 29.0,
-      "away_win_pct": 29.0,
-      "home_goals": 125,
-      "away_goals": 93,
-      "avg_home_goals": 1.34,
-      "avg_away_goals": 1.0
+      "away_win_pct": 30.0,
+      "home_goals": 132,
+      "away_goals": 103,
+      "avg_home_goals": 1.32,
+      "avg_away_goals": 1.03
      }
     },
     {
@@ -1731,16 +1731,16 @@
      "season": "2026/2027",
      "sid": 28001,
      "overview": {
-      "matches": 70,
-      "total_goals": 189,
-      "avg_goals": 2.7,
-      "home_win_pct": 47.1,
-      "draw_pct": 21.4,
-      "away_win_pct": 31.4,
-      "home_goals": 118,
-      "away_goals": 71,
-      "avg_home_goals": 1.69,
-      "avg_away_goals": 1.01
+      "matches": 79,
+      "total_goals": 214,
+      "avg_goals": 2.71,
+      "home_win_pct": 48.1,
+      "draw_pct": 22.8,
+      "away_win_pct": 29.1,
+      "home_goals": 137,
+      "away_goals": 77,
+      "avg_home_goals": 1.73,
+      "avg_away_goals": 0.97
      }
     },
     {
@@ -1767,16 +1767,16 @@
      "season": "2026/2027",
      "sid": 27984,
      "overview": {
-      "matches": 116,
-      "total_goals": 319,
-      "avg_goals": 2.75,
-      "home_win_pct": 40.5,
-      "draw_pct": 22.4,
-      "away_win_pct": 37.1,
-      "home_goals": 167,
-      "away_goals": 152,
-      "avg_home_goals": 1.44,
-      "avg_away_goals": 1.31
+      "matches": 123,
+      "total_goals": 348,
+      "avg_goals": 2.83,
+      "home_win_pct": 40.7,
+      "draw_pct": 22.8,
+      "away_win_pct": 36.6,
+      "home_goals": 183,
+      "away_goals": 165,
+      "avg_home_goals": 1.49,
+      "avg_away_goals": 1.34
      }
     },
     {
@@ -1828,16 +1828,16 @@
      "season": "2026/2027",
      "sid": 27951,
      "overview": {
-      "matches": 105,
-      "total_goals": 319,
-      "avg_goals": 3.04,
-      "home_win_pct": 41.0,
-      "draw_pct": 25.7,
+      "matches": 114,
+      "total_goals": 340,
+      "avg_goals": 2.98,
+      "home_win_pct": 42.1,
+      "draw_pct": 24.6,
       "away_win_pct": 33.3,
-      "home_goals": 163,
-      "away_goals": 156,
-      "avg_home_goals": 1.55,
-      "avg_away_goals": 1.49
+      "home_goals": 175,
+      "away_goals": 165,
+      "avg_home_goals": 1.54,
+      "avg_away_goals": 1.45
      }
     },
     {
@@ -1897,16 +1897,16 @@
      "season": "2026/2027",
      "sid": 28009,
      "overview": {
-      "matches": 147,
-      "total_goals": 442,
-      "avg_goals": 3.01,
-      "home_win_pct": 36.7,
-      "draw_pct": 27.2,
-      "away_win_pct": 36.1,
-      "home_goals": 230,
-      "away_goals": 212,
-      "avg_home_goals": 1.56,
-      "avg_away_goals": 1.44
+      "matches": 153,
+      "total_goals": 455,
+      "avg_goals": 2.97,
+      "home_win_pct": 37.3,
+      "draw_pct": 26.8,
+      "away_win_pct": 35.9,
+      "home_goals": 237,
+      "away_goals": 218,
+      "avg_home_goals": 1.55,
+      "avg_away_goals": 1.42
      }
     },
     {
@@ -1980,16 +1980,16 @@
      "season": "2026",
      "sid": 26763,
      "overview": {
-      "matches": 352,
-      "total_goals": 931,
-      "avg_goals": 2.64,
-      "home_win_pct": 48.6,
-      "draw_pct": 26.7,
-      "away_win_pct": 24.7,
-      "home_goals": 537,
-      "away_goals": 394,
+      "matches": 363,
+      "total_goals": 963,
+      "avg_goals": 2.65,
+      "home_win_pct": 48.5,
+      "draw_pct": 26.4,
+      "away_win_pct": 25.1,
+      "home_goals": 554,
+      "away_goals": 409,
       "avg_home_goals": 1.53,
-      "avg_away_goals": 1.12
+      "avg_away_goals": 1.13
      }
     },
     {
@@ -2118,16 +2118,16 @@
      "season": "2026/2027",
      "sid": 26810,
      "overview": {
-      "matches": 150,
-      "total_goals": 431,
-      "avg_goals": 2.87,
-      "home_win_pct": 42.7,
+      "matches": 162,
+      "total_goals": 467,
+      "avg_goals": 2.88,
+      "home_win_pct": 43.2,
       "draw_pct": 25.3,
-      "away_win_pct": 32.0,
-      "home_goals": 233,
-      "away_goals": 198,
-      "avg_home_goals": 1.55,
-      "avg_away_goals": 1.32
+      "away_win_pct": 31.5,
+      "home_goals": 255,
+      "away_goals": 212,
+      "avg_home_goals": 1.57,
+      "avg_away_goals": 1.31
      }
     },
     {
@@ -2270,16 +2270,16 @@
      "season": "2026/2027",
      "sid": 28307,
      "overview": {
-      "matches": 80,
-      "total_goals": 185,
-      "avg_goals": 2.31,
-      "home_win_pct": 37.5,
-      "draw_pct": 25.0,
-      "away_win_pct": 37.5,
-      "home_goals": 89,
-      "away_goals": 96,
-      "avg_home_goals": 1.11,
-      "avg_away_goals": 1.2
+      "matches": 90,
+      "total_goals": 202,
+      "avg_goals": 2.24,
+      "home_win_pct": 37.8,
+      "draw_pct": 26.7,
+      "away_win_pct": 35.6,
+      "home_goals": 99,
+      "away_goals": 103,
+      "avg_home_goals": 1.1,
+      "avg_away_goals": 1.14
      }
     },
     {
@@ -2328,16 +2328,16 @@
      "season": "2026/2027",
      "sid": 27970,
      "overview": {
-      "matches": 27,
-      "total_goals": 73,
-      "avg_goals": 2.7,
-      "home_win_pct": 48.1,
-      "draw_pct": 44.4,
-      "away_win_pct": 7.4,
-      "home_goals": 46,
-      "away_goals": 27,
+      "matches": 30,
+      "total_goals": 83,
+      "avg_goals": 2.77,
+      "home_win_pct": 46.7,
+      "draw_pct": 40.0,
+      "away_win_pct": 13.3,
+      "home_goals": 51,
+      "away_goals": 32,
       "avg_home_goals": 1.7,
-      "avg_away_goals": 1.0
+      "avg_away_goals": 1.07
      }
     },
     {
@@ -2397,16 +2397,16 @@
      "season": "2026/2027",
      "sid": 26811,
      "overview": {
-      "matches": 179,
-      "total_goals": 462,
-      "avg_goals": 2.58,
-      "home_win_pct": 43.0,
-      "draw_pct": 23.5,
+      "matches": 191,
+      "total_goals": 490,
+      "avg_goals": 2.57,
+      "home_win_pct": 44.0,
+      "draw_pct": 22.5,
       "away_win_pct": 33.5,
-      "home_goals": 249,
-      "away_goals": 213,
+      "home_goals": 266,
+      "away_goals": 224,
       "avg_home_goals": 1.39,
-      "avg_away_goals": 1.19
+      "avg_away_goals": 1.17
      }
     },
     {

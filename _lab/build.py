@@ -225,10 +225,29 @@ def parse_betslip(path):
                 rows_b.append({"no": int(g.group(1)), "vs": g.group(3).strip(),
                                "pick": ("弃" if g.group(4) == "-" else re.sub(r"\s+", "", g.group(4))), "tag": ""})
         rows_b.sort(key=lambda r: r["no"])
+    # 2026-12-03 用户要求：票面加 C 列。C 组小节是「09 尤文 3 ｜ 10 里昂 3 ｜ …」行内清单，
+    # 不是表格，所以单独按「序 名称 选号」切成 9 段解析。
+    rows_c, bets_c, cost_c = [], None, None
+    mc = re.search(r"^##+\s*C 组.*$", txt, re.M)
+    if mc:
+        hc = re.search(r"(\d+)\s*注\s*·\s*(\d+)\s*元", mc.group(0))
+        if hc:
+            bets_c, cost_c = int(hc.group(1)), int(hc.group(2))
+        seg = txt[mc.end():]
+        mseg = re.search(r"^##+\s", seg, re.M)
+        if mseg:
+            seg = seg[:mseg.start()]
+        body = re.sub(r"\s+", " ", seg).strip()
+        for part in body.split("｜"):
+            g = re.match(r"^\s*(\d{1,2})\s+.*?\s([013](?:/[013])*)\s*$", part.strip())
+            if g:
+                rows_c.append({"no": int(g.group(1)), "pick": re.sub(r"\s+", "", g.group(2))})
+        rows_c.sort(key=lambda r: r["no"])
     return {"issue": issue, "deadline": t.group(1) if t else "", "bets": int(m.group(1)) if m else None,
             "cost": int(m.group(2)) if m else None, "picks": pk, "drops": drops,
             "alerts": alerts, "note": note, "rows": rows,
-            "rows_b": rows_b, "bets_b": bets_b, "cost_b": cost_b}
+            "rows_b": rows_b, "bets_b": bets_b, "cost_b": cost_b,
+            "rows_c": rows_c, "bets_c": bets_c, "cost_c": cost_c}
 
 
 bf = latest(ARCH, "betslip_*.md")

@@ -528,21 +528,33 @@ if(T.settled&&(T.rows||[]).length){
  tb+="</tbody></table>";
 }
 (function(){
-  var RB2=T.rows_b||[];
-  if(!RB2.length){ $("#tk-body").innerHTML=tb; return; }
+  var RB2=T.rows_b||[], RC2=T.rows_c||[];
   var bp={}; RB2.forEach(function(r){bp[r.no]=(r.pick==="弃"?"-":r.pick);});
+  var cp={}; RC2.forEach(function(r){cp[r.no]=(r.pick||"-");});
+  var hasB=RB2.length>0, hasC=RC2.length>0;
+  if(!hasB&&!hasC){ $("#tk-body").innerHTML=tb; return; }
   var LBL2={"3":"主胜","1":"平","0":"客胜"}, hasRes2=!!T.result;
-  var h='<table><tr><th>序</th><th>对阵</th><th>选 A</th><th>选 B</th><th>实时赛果</th><th>官方结果</th></tr><tbody>';
+  var h='<table><tr><th>序</th><th>对阵</th><th>选 A</th>'
+    +(hasB?'<th>选 B</th>':'')
+    +(hasC?'<th>选 C</th>':'')
+    +'<th>实时赛果</th><th>官方结果</th></tr><tbody>';
   (T.rows||[]).forEach(function(r){
-    var a=(r.pick==="弃"?"-":r.pick), b=bp[r.no]||"-", res=r.res||"";
-    var okA=(a!=="-")&&res&&a.indexOf(res)>=0, okB=(b!=="-")&&res&&b.indexOf(res)>=0;
+    var a=(r.pick==="弃"?"-":r.pick), b=bp[r.no]||"-", c=cp[r.no]||"-", res=r.res||"";
+    var okA=(a!=="-")&&res&&a.indexOf(res)>=0,
+        okB=(b!=="-")&&res&&b.indexOf(res)>=0,
+        okC=(c!=="-")&&res&&c.indexOf(res)>=0;
+    var okAll=okA||okB||okC;
     h+='<tr><td class="n">'+pad(r.no)+'</td><td>'+r.vs+'</td>'
       +'<td class="'+(a==="-"?"drop":"pick")+'">'+a+'</td>'
-      +'<td class="'+(b==="-"?"drop":"pick")+'">'+b+'</td>'
+      +(hasB?'<td class="'+(b==="-"?"drop":"pick")+'">'+b+'</td>':'')
+      +(hasC?'<td class="'+(c==="-"?"drop":"pick")+'">'+c+'</td>':'')
       +'<td class="n">'+(r.live||"—")+'</td>'
-      +'<td>'+(hasRes2?(res?((LBL2[res]||res)+" "+(okA||okB?'<span class="up">✓ 中</span>':'<span class="dn">✗ 未中</span>')):"--"):'<span class="mut">待开奖</span>')+'</td></tr>';
+      +'<td>'+(hasRes2?(res?((LBL2[res]||res)+" "+(okAll?'<span class="up">✓ 中</span>':'<span class="dn">✗ 未中</span>')):"--"):'<span class="mut">待开奖</span>')+'</td></tr>';
   });
   h+="</tbody></table>";
+  if(hasC&&T.bets_c){
+    h+='<div class="note">C 组：'+T.bets_c+'注/'+T.cost_c+'元（9 场全单选的 2 元票，与 A/B 分开算注）</div>';
+  }
   $("#tk-body").innerHTML=h;
 })();
 $("#tk-alert").innerHTML=(T.drops?('<div class="note">未选场次：'+T.drops+'</div>'):"")+(T.alerts?('<ul class="note">'+T.alerts.map(a=>"<li>"+a+"</li>").join("")+"</ul>"):"");

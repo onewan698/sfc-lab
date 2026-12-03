@@ -556,12 +556,19 @@ if(T.settled&&(T.rows||[]).length){
       +'<td>'+(hasRes2?(res?((LBL2[res]||res)+" "+(okAll?'<span class="up">✓ 中</span>':'<span class="dn">✗ 未中</span>')):"--"):'<span class="mut">待开奖</span>')+'</td></tr>';
   });
   h+="</tbody></table>";
-  var sum=[];
-  sum.push('A 组 '+hitA+'/'+nA);
-  if(hasB)sum.push('B 组 '+hitB+'/'+nB);
-  if(hasC)sum.push('C 组 '+hitC+'/'+nC);
-  h+='<div class="note tk-sum">本期命中：<b>'+sum.join('　·　')+'</b>'
-    +(hasRes2?'':'　<span class="mut">（待开奖，随每小时重建更新）</span>')+'</div>';
+  if(hasRes2){
+    var sum=[];
+    sum.push('A 组 '+hitA+'/'+nA);
+    if(hasB)sum.push('B 组 '+hitB+'/'+nB);
+    if(hasC)sum.push('C 组 '+hitC+'/'+nC);
+    h+='<div class="note tk-sum">本期命中：<b>'+sum.join('　·　')+'</b></div>';
+  }else{
+    var cnt='A 组 '+nA+' 场';
+    if(hasB)cnt+=' · B 组 '+nB+' 场';
+    if(hasC)cnt+=' · C 组 '+nC+' 场';
+    h+='<div class="note tk-sum">本期命中：<b>待官方开奖回填</b>　<span class="mut">（'+cnt
+      +'；赛果栏是实时比分，官方 310 出来后才判 ✓/✗，本页每小时重建）</span></div>';
+  }
   if(hasC){
     h+='<div class="note">C 组 = '+(T.bets_c||1)+'注/'+(T.cost_c||2)+'元的 9 场全单选票，与 A/B 分开算注、单独算中奖（复式每票最多中 1 注）</div>';
   }

@@ -534,12 +534,16 @@ if(T.settled&&(T.rows||[]).length){
   var hasB=RB2.length>0, hasC=RC2.length>0;
   if(!hasB&&!hasC){ $("#tk-body").innerHTML=tb; return; }
   var LBL2={"3":"主胜","1":"平","0":"客胜"}, hasRes2=!!T.result;
-  var h='<table><tr><th>序</th><th>对阵</th><th>选 A</th>'
-    +(hasB?'<th>选 B</th>':'')
-    +(hasC?'<th>选 C</th>':'')
-    +'<th>实时赛果</th><th>官方结果</th></tr><tbody>';
+  var h='<table class="tk-grp"><tr><th>序</th><th>对阵</th><th class="cgrp">A</th>'
+    +(hasB?'<th class="cgrp">B</th>':'')
+    +(hasC?'<th class="cgrp">C</th>':'')
+    +'<th>赛果</th><th>判定</th></tr><tbody>';
+  var hitA=0,nA=0,hitB=0,nB=0,hitC=0,nC=0;
   (T.rows||[]).forEach(function(r){
     var a=(r.pick==="弃"?"-":r.pick), b=bp[r.no]||"-", c=cp[r.no]||"-", res=r.res||"";
+    if(a!=="-"){nA++; if(res&&a.indexOf(res)>=0)hitA++;}
+    if(hasB&&b!=="-"){nB++; if(res&&b.indexOf(res)>=0)hitB++;}
+    if(hasC&&c!=="-"){nC++; if(res&&c.indexOf(res)>=0)hitC++;}
     var okA=(a!=="-")&&res&&a.indexOf(res)>=0,
         okB=(b!=="-")&&res&&b.indexOf(res)>=0,
         okC=(c!=="-")&&res&&c.indexOf(res)>=0;
@@ -552,8 +556,14 @@ if(T.settled&&(T.rows||[]).length){
       +'<td>'+(hasRes2?(res?((LBL2[res]||res)+" "+(okAll?'<span class="up">✓ 中</span>':'<span class="dn">✗ 未中</span>')):"--"):'<span class="mut">待开奖</span>')+'</td></tr>';
   });
   h+="</tbody></table>";
-  if(hasC&&T.bets_c){
-    h+='<div class="note">C 组：'+T.bets_c+'注/'+T.cost_c+'元（9 场全单选的 2 元票，与 A/B 分开算注）</div>';
+  var sum=[];
+  sum.push('A 组 '+hitA+'/'+nA);
+  if(hasB)sum.push('B 组 '+hitB+'/'+nB);
+  if(hasC)sum.push('C 组 '+hitC+'/'+nC);
+  h+='<div class="note tk-sum">本期命中：<b>'+sum.join('　·　')+'</b>'
+    +(hasRes2?'':'　<span class="mut">（待开奖，随每小时重建更新）</span>')+'</div>';
+  if(hasC){
+    h+='<div class="note">C 组 = '+(T.bets_c||1)+'注/'+(T.cost_c||2)+'元的 9 场全单选票，与 A/B 分开算注、单独算中奖（复式每票最多中 1 注）</div>';
   }
   $("#tk-body").innerHTML=h;
 })();

@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-03 09:00:29",
+ "ts": "2026-12-04 09:00:02",
  "rows": [
   {
    "name": "0 调试Chrome 9222",
@@ -24,7 +24,7 @@
   {
    "name": "4 trade/rj 官方SP层",
    "status": "✓",
-   "msg": "fixture 14 个 / 已有SP 0 场"
+   "msg": "fixture 14 个 / 已有SP 7 场"
   },
   {
    "name": "5 kaijiang sfc 开奖",
@@ -48,8 +48,8 @@
   },
   {
    "name": "9 odds 欧赔平均",
-   "status": "⚠",
-   "msg": "fid=1420554 字段缺失"
+   "status": "✓",
+   "msg": "fid=1420554 avwinc2 在"
   },
   {
    "name": "10 同赔历史 ajax",
@@ -68,5 +68,5 @@
   }
  ],
  "bad": 0,
- "warn": 2
+ "warn": 1
 }

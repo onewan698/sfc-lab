@@ -237,11 +237,28 @@ def parse_betslip(path):
         mseg = re.search(r"^##+\s", seg, re.M)
         if mseg:
             seg = seg[:mseg.start()]
-        body = re.sub(r"\s+", " ", seg).strip()
-        for part in body.split("｜"):
-            g = re.match(r"^\s*(\d{1,2})\s+.*?\s([013](?:/[013])*)\s*$", part.strip())
-            if g:
-                rows_c.append({"no": int(g.group(1)), "pick": re.sub(r"\s+", "", g.group(2))})
+        # 2026-12-05 v28：C 组改成「注N：01 3 ｜ 02 3 ｜ …」多注清单
+        # 每注 9 场全单选，5 注组合不同 → 统计每场出现次数与方向（方向都是首选）
+        cnt, pick = {}, {}
+        for ln in seg.splitlines():
+            mm = re.match(r"^\s*注\d+[:：](.+)$", ln.strip())
+            if not mm:
+                continue
+            for part in mm.group(1).split("｜"):
+                g = re.match(r"^\s*(\d{1,2})\s+([013](?:/[013])*)\s*$", part.strip())
+                if g:
+                    no = int(g.group(1))
+                    cnt[no] = cnt.get(no, 0) + 1
+                    pick.setdefault(no, re.sub(r"\s+", "", g.group(2)))
+        if cnt:
+            for no in sorted(cnt):
+                rows_c.append({"no": no, "pick": pick[no] + ("×%d" % cnt[no] if cnt[no] > 1 else "")})
+        else:
+            body = re.sub(r"\s+", " ", seg).strip()
+            for part in body.split("｜"):
+                g = re.match(r"^\s*(\d{1,2})\s+.*?\s([013](?:/[013])*)\s*$", part.strip())
+                if g:
+                    rows_c.append({"no": int(g.group(1)), "pick": re.sub(r"\s+", "", g.group(2))})
         rows_c.sort(key=lambda r: r["no"])
     return {"issue": issue, "deadline": t.group(1) if t else "", "bets": int(m.group(1)) if m else None,
             "cost": int(m.group(2)) if m else None, "picks": pk, "drops": drops,

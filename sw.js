@@ -1,5 +1,5 @@
-/* 小九足球 service worker —— 构建于 202612080001（内容一变浏览器就自动换版） */
-var CACHE = "xj9-202612080001";
+/* 小九足球 service worker —— 构建于 202612080750（内容一变浏览器就自动换版） */
+var CACHE = "xj9-202612080750";
 var PRE = ["/", "/manifest.webmanifest", "/icon-192.png", "/icon-512.png", "/favicon.ico"];
 self.addEventListener("install", function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(PRE); })

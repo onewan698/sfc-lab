@@ -790,7 +790,7 @@ if sig_rows:
         if not p:
             # tier 4 = 该场还没开盘（500 的 data-pjgl 为空）。只占位显示「待定」，不参与注数计算；
             # 2026-11-13 用户发现任14 少了 3 场——根因在 sfc500.py 把这类行整行丢了。
-            p14.append([r["no"], "待定", 0, 0, 4])
+            p14.append([r["no"], "待定", 0, 0, 4, 0])
             continue
         order = sorted(p.items(), key=lambda kv: -kv[1])
         (top, ptop), sec_pair = order[0], order[1]
@@ -801,9 +801,10 @@ if sig_rows:
         second = "1" if (ptop >= 45 or pdraw >= 28) else sec_pair[0]
         if second == top:
             second = order[1][0] if order[1][0] != top else order[2][0]
+        psec = p.get(second) or 0          # 次选方向的隐含概率（v29 用来分配双选名额）
         # 胆分级：一级胆=均概率≥57%（实测命中 57%+）；二级胆=52~57% 且 平局隐含<28%；其余=该双选
         tier = 1 if ptop >= 57 else (2 if (ptop >= 52 and pdraw < 28) else 3)
-        p14.append([r["no"], top + second, ptop, pdraw, tier])
+        p14.append([r["no"], top + second, ptop, pdraw, tier, psec])
     # v6（2026-11-08 17:15 用户定：「任14 默认 16 注/32 元，双选名额参考 DeepSeek 来配合选择」）
     #   名额数不变（4 个 = 16注/32元，上限内取低值），只改**分配**：
     #   ① 先算 DeepSeek 赛前盲写参考；② 它与百家首选分歧的中游场先占名额（按平隐含，最多 2 个）；
@@ -817,12 +818,23 @@ if sig_rows:
         x[4] = 3
     upgraded = set()          # 被迫单选的场（二级胆/名额不够），站点与票面都要单独标注
     need = sorted([x for x in p14 if x[4] == 3], key=lambda x: (-x[3], x[2]))
-    seat = [x[0] for x in need if x[0] in diff][:2]
-    for x in need:
-        if len(seat) >= 5:      # v18（2026-11-11）：任14 默认 5 双 = 32注/64元（原 4 双 16注）
-            break
-        if x[0] not in seat:
-            seat.append(x[0])
+    # 2026-12-11 v29（用户按回测选定）：双选名额改给「次选概率最高」的 5 场。
+    # 20,000 期模拟：次选最高 1.19% ≥13 场 ｜ 现行(首选最低) 1.12% ｜ 平隐含最高 0.98%
+    # ｜ 覆盖增益最大 0.295%（最差，说明「覆盖高」的场本来就安全，给它双选是浪费）。
+    # 2026-12-11 用户定：任14 双选 5 个（64元）为常态，**「有必要时」才加到 6 个（128元）**。
+    # 判据：非胆场里第 6 好的「次选概率」≥ RQ14_D6_TH（默认 30%）才加第 6 个名额。
+    # 回测（20,000 期）：6双必上 1.30%/128元；按阈值动态只在小部分期次上 6 双，性价比更高。
+    _cand = sorted([y for y in p14 if y[4] == 3],
+                   key=lambda x: (-(x[5] if len(x) > 5 else 0), -x[2]))
+    _env = os.environ.get("RQ14_DOUBLES") or "auto"
+    if _env == "auto":
+        _th = float(os.environ.get("RQ14_D6_TH") or 30.0)
+        _dbl_n = 5
+        if len(_cand) >= 6 and (_cand[5][5] if len(_cand[5]) > 5 else 0) >= _th:
+            _dbl_n = 6
+    else:
+        _dbl_n = int(_env)
+    seat = [x[0] for x in _cand[:_dbl_n]]
     seat = set(seat)
     for x in demote:
         if x[0] not in seat:                  # DeepSeek 想降级但抢不到名额 → 恢复二级胆身份（仍是胆，只是不双选）

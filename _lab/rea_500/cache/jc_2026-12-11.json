@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T09:01:02",
+ "generated_at": "2026-12-11T10:01:03",
  "jc": [
   {
    "code": "周五001",
@@ -2210,200 +2210,7 @@
    "src": "sporttery"
   }
  ],
- "bc": [
-  {
-   "code": "86",
-   "num": 86,
-   "lg": "墨超",
-   "country": "墨西哥",
-   "home": "蓝十字",
-   "away": "瓜达拉哈拉",
-   "home_full": "蓝十字",
-   "away_full": "瓜达拉哈拉",
-   "at": "2026-12-11 10:00",
-   "ddl": "2026-12-11 09:50",
-   "give": 0.0,
-   "spf": null,
-   "rqspf": {
-    "3": 2.28,
-    "1": 3.03,
-    "0": 4.27
-   },
-   "ttg": [
-    {
-     "g": 0,
-     "sp": 7.4,
-     "plus": false
-    },
-    {
-     "g": 1,
-     "sp": 5.3,
-     "plus": false
-    },
-    {
-     "g": 2,
-     "sp": 4.45,
-     "plus": false
-    },
-    {
-     "g": 3,
-     "sp": 5.5,
-     "plus": false
-    },
-    {
-     "g": 4,
-     "sp": 7.73,
-     "plus": false
-    },
-    {
-     "g": 5,
-     "sp": 13.53,
-     "plus": false
-    },
-    {
-     "g": 6,
-     "sp": 24.82,
-     "plus": false
-    },
-    {
-     "g": 7,
-     "sp": 37.35,
-     "plus": true
-    }
-   ],
-   "crs": [
-    {
-     "label": "胜其它",
-     "res": "3+",
-     "sp": 61.18
-    },
-    {
-     "label": "1:0",
-     "res": "3",
-     "sp": 10.2
-    },
-    {
-     "label": "2:0",
-     "res": "3",
-     "sp": 16.53
-    },
-    {
-     "label": "2:1",
-     "res": "3",
-     "sp": 10.34
-    },
-    {
-     "label": "3:0",
-     "res": "3",
-     "sp": 40.23
-    },
-    {
-     "label": "3:1",
-     "res": "3",
-     "sp": 26.8
-    },
-    {
-     "label": "3:2",
-     "res": "3",
-     "sp": 20.08
-    },
-    {
-     "label": "4:0",
-     "res": "3",
-     "sp": 68.75
-    },
-    {
-     "label": "4:1",
-     "res": "3",
-     "sp": 73.95
-    },
-    {
-     "label": "4:2",
-     "res": "3",
-     "sp": 71.3
-    },
-    {
-     "label": "平其它",
-     "res": "1+",
-     "sp": 178.67
-    },
-    {
-     "label": "0:0",
-     "res": "1",
-     "sp": 9.88
-    },
-    {
-     "label": "1:1",
-     "res": "1",
-     "sp": 7.56
-    },
-    {
-     "label": "2:2",
-     "res": "1",
-     "sp": 15.06
-    },
-    {
-     "label": "3:3",
-     "res": "1",
-     "sp": 41.98
-    },
-    {
-     "label": "负其它",
-     "res": "0+",
-     "sp": 94.91
-    },
-    {
-     "label": "0:1",
-     "res": "0",
-     "sp": 15.31
-    },
-    {
-     "label": "0:2",
-     "res": "0",
-     "sp": 28.79
-    },
-    {
-     "label": "1:2",
-     "res": "0",
-     "sp": 20.56
-    },
-    {
-     "label": "0:3",
-     "res": "0",
-     "sp": 73.43
-    },
-    {
-     "label": "1:3",
-     "res": "0",
-     "sp": 40.37
-    },
-    {
-     "label": "2:3",
-     "res": "0",
-     "sp": 37.33
-    },
-    {
-     "label": "0:4",
-     "res": "0",
-     "sp": 257.1
-    },
-    {
-     "label": "1:4",
-     "res": "0",
-     "sp": 133.08
-    },
-    {
-     "label": "2:4",
-     "res": "0",
-     "sp": 105.31
-    }
-   ],
-   "pool_status": "在售",
-   "fid": "2304281",
-   "lg_id": "19889",
-   "src": "500/bjdc"
-  }
- ],
+ "bc": [],
  "meta": {
   "cache_file": "D:\\BaiduNetdiskDownload\\竞彩足球数据\\rea_500\\cache\\jc_2026-12-11.json",
   "from_cache": false,
@@ -2414,8 +2221,10 @@
    "https://trade.500.com/bjdc/project_fq_bf.php"
   ],
   "n_requests": 4,
-  "warnings": [],
-  "bc_excluded_not_on_sale": 85,
+  "warnings": [
+   "BC 列表页解析到 0 场, 页面结构可能已变 (page len=299671)"
+  ],
+  "bc_excluded_not_on_sale": 86,
   "bc_ttg_rows": 86,
   "bc_crs_rows": 86,
   "jc_last_update": "2026-12-10 21:50:07",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T23:01:02",
+ "generated_at": "2026-12-25T00:01:02",
  "jc": [
   {
    "code": "周六002",
@@ -1660,7 +1660,7 @@
  ],
  "bc": [],
  "meta": {
-  "cache_file": "D:\\BaiduNetdiskDownload\\竞彩足球数据\\rea_500\\cache\\jc_2026-12-24.json",
+  "cache_file": "D:\\BaiduNetdiskDownload\\竞彩足球数据\\rea_500\\cache\\jc_2026-12-25.json",
   "from_cache": false,
   "requests": [
    "https://webapi.sporttery.cn/gateway/jc/football/getMatchCalculatorV1.qry?poolPoolStatus=101&channel=c",

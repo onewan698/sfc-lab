@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T21:01:02",
+ "generated_at": "2026-12-24T22:01:02",
  "jc": [
   {
    "code": "周六002",
@@ -252,21 +252,21 @@
     {
      "c": "CRS",
      "name": "比分",
-     "single": 1,
+     "single": 0,
      "allup": 1,
      "st": "Selling"
     },
     {
      "c": "TTG",
      "name": "总进球数",
-     "single": 1,
+     "single": 0,
      "allup": 1,
      "st": "Selling"
     },
     {
      "c": "HAFU",
      "name": "半全场胜平负",
-     "single": 1,
+     "single": 0,
      "allup": 1,
      "st": "Selling"
     }
@@ -528,21 +528,21 @@
     {
      "c": "CRS",
      "name": "比分",
-     "single": 1,
+     "single": 0,
      "allup": 1,
      "st": "Selling"
     },
     {
      "c": "TTG",
      "name": "总进球数",
-     "single": 1,
+     "single": 0,
      "allup": 1,
      "st": "Selling"
     },
     {
      "c": "HAFU",
      "name": "半全场胜平负",
-     "single": 1,
+     "single": 0,
      "allup": 1,
      "st": "Selling"
     }
@@ -790,7 +790,7 @@
     {
      "c": "HAD",
      "name": "胜平负",
-     "single": 1,
+     "single": 0,
      "allup": 1,
      "st": "Selling"
     },
@@ -804,21 +804,21 @@
     {
      "c": "CRS",
      "name": "比分",
-     "single": 1,
+     "single": 0,
      "allup": 1,
      "st": "Selling"
     },
     {
      "c": "TTG",
      "name": "总进球数",
-     "single": 1,
+     "single": 0,
      "allup": 1,
      "st": "Selling"
     },
     {
      "c": "HAFU",
      "name": "半全场胜平负",
-     "single": 1,
+     "single": 0,
      "allup": 1,
      "st": "Selling"
     }
@@ -1080,21 +1080,21 @@
     {
      "c": "CRS",
      "name": "比分",
-     "single": 1,
+     "single": 0,
      "allup": 1,
      "st": "Selling"
     },
     {
      "c": "TTG",
      "name": "总进球数",
-     "single": 1,
+     "single": 0,
      "allup": 1,
      "st": "Selling"
     },
     {
      "c": "HAFU",
      "name": "半全场胜平负",
-     "single": 1,
+     "single": 0,
      "allup": 1,
      "st": "Selling"
     }
@@ -1356,21 +1356,21 @@
     {
      "c": "CRS",
      "name": "比分",
-     "single": 1,
+     "single": 0,
      "allup": 1,
      "st": "Selling"
     },
     {
      "c": "TTG",
      "name": "总进球数",
-     "single": 1,
+     "single": 0,
      "allup": 1,
      "st": "Selling"
     },
     {
      "c": "HAFU",
      "name": "半全场胜平负",
-     "single": 1,
+     "single": 0,
      "allup": 1,
      "st": "Selling"
     }
@@ -1632,21 +1632,21 @@
     {
      "c": "CRS",
      "name": "比分",
-     "single": 1,
+     "single": 0,
      "allup": 1,
      "st": "Selling"
     },
     {
      "c": "TTG",
      "name": "总进球数",
-     "single": 1,
+     "single": 0,
      "allup": 1,
      "st": "Selling"
     },
     {
      "c": "HAFU",
      "name": "半全场胜平负",
-     "single": 1,
+     "single": 0,
      "allup": 1,
      "st": "Selling"
     }
@@ -1670,7 +1670,7 @@
   ],
   "n_requests": 4,
   "warnings": [
-   "BC 列表页解析到 0 场, 页面结构可能已变 (page len=107169)"
+   "BC 列表页解析到 0 场, 页面结构可能已变 (page len=107170)"
   ],
   "bc_excluded_not_on_sale": 14,
   "bc_ttg_rows": 14,

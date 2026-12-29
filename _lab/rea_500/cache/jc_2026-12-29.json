@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T08:01:02",
+ "generated_at": "2026-12-29T09:01:02",
  "jc": [
   {
    "code": "周二001",
@@ -290,12 +290,12 @@
   ],
   "n_requests": 4,
   "warnings": [
-   "BC 列表页解析到 0 场, 页面结构可能已变 (page len=291662)"
+   "BC 列表页解析到 0 场, 页面结构可能已变 (page len=291663)"
   ],
   "bc_excluded_not_on_sale": 83,
   "bc_ttg_rows": 83,
   "bc_crs_rows": 83,
-  "jc_last_update": "2026-12-28 21:56:32",
+  "jc_last_update": "2026-12-28 20:19:46",
   "jc_total_count": 1,
   "jc_date_list": [
    {
